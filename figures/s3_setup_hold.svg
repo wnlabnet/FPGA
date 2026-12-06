@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350">
+<defs><marker id="arrow-2e7d32" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2e7d32"/></marker><marker id="arrow-2e7d32-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2e7d32"/></marker><marker id="arrow-888888" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#888888"/></marker><marker id="arrow-888888-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#888888"/></marker><marker id="arrow-c8102e" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c8102e"/></marker><marker id="arrow-c8102e-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c8102e"/></marker><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="140" y="65" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="black">clk</text>
+<text x="140" y="135" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="black">発射側の出力</text>
+<text x="140" y="205" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="black">取り込み側の入力</text>
+<path d="M 150.0 75.0 L 190.0 75.0 L 190.0 45.0 L 470.0 45.0 L 470.0 75.0 L 750.0 75.0 L 750.0 45.0 L 910.0 45.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 150.0 130.0 L 157.0 115.0 L 233.0 115.0 L 240.0 130.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 150.0 130.0 L 157.0 145.0 L 233.0 145.0 L 240.0 130.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="195.0" y="135" font-family="Noto Sans Mono CJK JP, monospace" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">旧</text>
+<path d="M 240.0 130.0 L 247.0 115.0 L 793.0 115.0 L 800.0 130.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 240.0 130.0 L 247.0 145.0 L 793.0 145.0 L 800.0 130.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="520.0" y="135" font-family="Noto Sans Mono CJK JP, monospace" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">新しい値</text>
+<path d="M 800.0 130.0 L 807.0 115.0 L 903.0 115.0 L 910.0 130.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 800.0 130.0 L 807.0 145.0 L 903.0 145.0 L 910.0 130.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="855.0" y="135" font-family="Noto Sans Mono CJK JP, monospace" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">その次</text>
+<path d="M 150.0 200.0 L 157.0 185.0 L 263.0 185.0 L 270.0 200.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 150.0 200.0 L 157.0 215.0 L 263.0 215.0 L 270.0 200.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="210.0" y="205" font-family="Noto Sans Mono CJK JP, monospace" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">旧</text>
+<rect x="277" y="185" width="286" height="30" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 270.0 200.0 L 277.0 185.0 L 563.0 185.0 L 570.0 200.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 270.0 200.0 L 277.0 215.0 L 563.0 215.0 L 570.0 200.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="420.0" y="205" font-family="Noto Sans Mono CJK JP, monospace" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">変化中（不定）</text>
+<path d="M 570.0 200.0 L 577.0 185.0 L 823.0 185.0 L 830.0 200.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 570.0 200.0 L 577.0 215.0 L 823.0 215.0 L 830.0 200.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="837" y="185" width="66" height="30" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 830.0 200.0 L 837.0 185.0 L 903.0 185.0 L 910.0 200.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 830.0 200.0 L 837.0 215.0 L 903.0 215.0 L 910.0 200.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 190.0 30.0 L 190.0 300.0" fill="none" stroke="#888888" stroke-width="1" stroke-linejoin="miter" stroke-dasharray="4 4"/>
+<path d="M 750.0 30.0 L 750.0 300.0" fill="none" stroke="#888888" stroke-width="1" stroke-linejoin="miter" stroke-dasharray="4 4"/>
+<rect x="680" y="172" width="70" height="56" fill="#f8d7dc" stroke="#c8102e" stroke-width="1"/>
+<text x="715.0" y="252" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#c8102e">t_su</text>
+<rect x="750" y="172" width="40" height="56" fill="#f8d7dc" stroke="#c8102e" stroke-width="1"/>
+<text x="770.0" y="252" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#c8102e">t_h</text>
+<path d="M 200.0 100.0 L 230.0 100.0" fill="none" stroke="#c8102e" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-c8102e)" marker-start="url(#arrow-c8102e-s)"/>
+<path d="M 190.0 92.0 L 190.0 108.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 240.0 92.0 L 240.0 108.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="215.0" y="92" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">t_co</text>
+<text x="215.0" y="92" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#c8102e">t_co</text>
+<path d="M 250.0 170.0 L 560.0 170.0" fill="none" stroke="#c8102e" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-c8102e)" marker-start="url(#arrow-c8102e-s)"/>
+<path d="M 240.0 162.0 L 240.0 178.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 570.0 162.0 L 570.0 178.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="405.0" y="162" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">t_comb</text>
+<text x="405.0" y="162" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#c8102e">t_comb</text>
+<path d="M 580.0 240.0 L 670.0 240.0" fill="none" stroke="#2e7d32" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-2e7d32)" marker-start="url(#arrow-2e7d32-s)"/>
+<path d="M 570.0 232.0 L 570.0 248.0" fill="none" stroke="#2e7d32" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 680.0 232.0 L 680.0 248.0" fill="none" stroke="#2e7d32" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="625.0" y="258" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">スラック（余裕）</text>
+<text x="625.0" y="258" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#2e7d32">スラック（余裕）</text>
+<path d="M 250.0 240.0 L 260.0 240.0" fill="none" stroke="#888888" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-888888)" marker-start="url(#arrow-888888-s)"/>
+<path d="M 240.0 232.0 L 240.0 248.0" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 270.0 232.0 L 270.0 248.0" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="255.0" y="258" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">t_comb,min</text>
+<text x="255.0" y="258" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#888888">t_comb,min</text>
+<text x="190" y="22" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#888888">エッジ 1（発射）</text>
+<text x="750" y="22" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#888888">エッジ 2（取り込み）</text>
+<path d="M 760.0 285.0 L 820.0 285.0" fill="none" stroke="#c8102e" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-c8102e)" marker-start="url(#arrow-c8102e-s)"/>
+<path d="M 750.0 277.0 L 750.0 293.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 830.0 277.0 L 830.0 293.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="625.0" y="205" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">確定</text>
+<text x="830" y="314" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#c8102e">ホールドの条件：t_co + t_comb,min ≥ t_h</text>
+<text x="450" y="342" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#c8102e">スラック ＝ T −（t_co ＋ t_comb ＋ t_su）。負になると、取り込み側は確定前の値を拾う。</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+<defs><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="340" y="30" width="230" height="280" fill="white" stroke="black" stroke-width="3"/>
+<text x="455.0" y="166.0" font-family="Noto Sans CJK JP, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="black">tdes_core</text>
+<text x="455.0" y="190.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#888888">（中身は未定）</text>
+<text x="348" y="70" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="start" fill="black">clk</text>
+<path d="M 220.0 65.0 L 330.0 65.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="210" y="70" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="black">クロック</text>
+<text x="348" y="105" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="start" fill="black">rst</text>
+<path d="M 220.0 100.0 L 330.0 100.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="210" y="105" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="black">リセット</text>
+<text x="348" y="150" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="start" fill="black">key</text>
+<path d="M 220.0 145.0 L 330.0 145.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 275.0 152.0 L 285.0 138.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="280" y="135" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">192</text>
+<text x="210" y="150" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="black">鍵 K1・K2・K3</text>
+<text x="348" y="200" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="start" fill="black">in_valid</text>
+<path d="M 220.0 195.0 L 330.0 195.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="210" y="200" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="black">入力が有効</text>
+<text x="348" y="235" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="start" fill="black">in_ready</text>
+<path d="M 340.0 230.0 L 230.0 230.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="210" y="235" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="black">受け付け可能</text>
+<text x="348" y="280" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="start" fill="black">in_data</text>
+<path d="M 220.0 275.0 L 330.0 275.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 275.0 282.0 L 285.0 268.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="280" y="265" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">64</text>
+<text x="210" y="280" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="black">平文</text>
+<text x="562" y="125" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">out_valid</text>
+<path d="M 570.0 120.0 L 680.0 120.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="700" y="125" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="black">出力が有効</text>
+<text x="562" y="205" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">out_data</text>
+<path d="M 570.0 200.0 L 680.0 200.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 625.0 207.0 L 635.0 193.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="630" y="190" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">64</text>
+<text x="700" y="205" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="black">暗号文</text>
+<text x="455.0" y="332" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">数字はビット幅</text>
+</svg>

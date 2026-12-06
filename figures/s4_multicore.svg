@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="372" viewBox="0 0 900 372">
+<defs><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M 20.0 180.0 L 120.0 180.0" fill="none" stroke="black" stroke-width="3" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="20" y="168" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="black">平文の列</text>
+<rect x="130" y="110" width="120" height="140" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="190.0" y="166.70000000000002" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">分配</text>
+<text x="190.0" y="184.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">（順番に</text>
+<text x="190.0" y="203.10000000000002" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">割り当て）</text>
+<rect x="370" y="40" width="180" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="460.0" y="69.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア 1（[B] や [D]）</text>
+<path d="M 250.0 125.0 L 330.0 125.0 L 330.0 65.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 330.0 65.0 L 360.0 65.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 550.0 65.0 L 600.0 65.0 L 600.0 125.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 600.0 125.0 L 640.0 125.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="370" y="110" width="180" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="460.0" y="139.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア 2（[B] や [D]）</text>
+<path d="M 250.0 161.0 L 320.0 161.0 L 320.0 135.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 320.0 135.0 L 360.0 135.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 550.0 135.0 L 610.0 135.0 L 610.0 161.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 610.0 161.0 L 640.0 161.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="370" y="180" width="180" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="460.0" y="209.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア 3（[B] や [D]）</text>
+<path d="M 250.0 197.0 L 310.0 197.0 L 310.0 205.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 310.0 205.0 L 360.0 205.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 550.0 205.0 L 620.0 205.0 L 620.0 197.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 620.0 197.0 L 640.0 197.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="370" y="275" width="180" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="460.0" y="304.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア N（[B] や [D]）</text>
+<path d="M 250.0 233.0 L 300.0 233.0 L 300.0 300.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 300.0 300.0 L 360.0 300.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 550.0 300.0 L 630.0 300.0 L 630.0 233.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 630.0 233.0 L 640.0 233.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="460" y="255" font-family="Noto Sans CJK JP, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="black">⋮</text>
+<rect x="650" y="110" width="120" height="140" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="710.0" y="166.70000000000002" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">収集</text>
+<text x="710.0" y="184.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">（割り当てた</text>
+<text x="710.0" y="203.10000000000002" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">順に取り出す）</text>
+<path d="M 770.0 180.0 L 870.0 180.0" fill="none" stroke="black" stroke-width="3" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="880" y="168" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="black">暗号文の列</text>
+<text x="450" y="340" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#c8102e">コアを N 個並べると、スループットも回路資源もおよそ N 倍になる</text>
+<text x="450" y="362" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">処理時間がどのコアでも同じなら、割り当てた順に取り出すだけで入力の順にそろう</text>
+</svg>

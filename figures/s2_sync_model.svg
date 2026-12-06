@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300">
+<defs><marker id="arrow-1f4fbf" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f4fbf"/></marker><marker id="arrow-1f4fbf-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f4fbf"/></marker><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="250" y="60" width="230" height="130" fill="white" stroke="black" stroke-width="2" rx="12"/>
+<text x="365.0" y="120.5" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="black">組み合わせ回路</text>
+<text x="365.0" y="140.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="black">次の状態と出力を計算</text>
+<rect x="250" y="220" width="230" height="56" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="365.0" y="253.25" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="black">状態レジスタ</text>
+<polygon points="357.0,276.0 365.0,266.0 373.0,276.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 60.0 100.0 L 240.0 100.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="60" y="90" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="black">入力 x</text>
+<path d="M 480.0 100.0 L 710.0 100.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="720" y="90" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="end" fill="black">出力 y</text>
+<path d="M 480.0 160.0 L 560.0 160.0 L 560.0 248.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 560.0 248.0 L 490.0 248.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="570" y="210" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#1f4fbf">次の状態 s′</text>
+<path d="M 250.0 248.0 L 170.0 248.0 L 170.0 160.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 170.0 160.0 L 240.0 160.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="160" y="210" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="end" fill="#1f4fbf">現在の状態 s</text>
+<path d="M 365.0 296.0 L 365.0 286.0" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-1f4fbf)"/>
+<text x="380" y="294" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="start" fill="#1f4fbf">clk</text>
+<text x="640" y="270" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#c8102e">s ← s′ はクロックの</text>
+<text x="640" y="288" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#c8102e">立ち上がりでだけ起こる</text>
+</svg>

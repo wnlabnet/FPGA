@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="345" viewBox="0 0 920 345">
+<defs><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="40" width="400" height="240" fill="white" stroke="black" stroke-width="2"/>
+<text x="220" y="28" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="black">(a) 1 つの鍵レジスタから全体へ</text>
+<rect x="170" y="60" width="80" height="70" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="210.0" y="99.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア</text>
+<rect x="310" y="60" width="80" height="70" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="350.0" y="99.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア</text>
+<rect x="170" y="160" width="80" height="70" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="210.0" y="199.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア</text>
+<rect x="310" y="160" width="80" height="70" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="350.0" y="199.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア</text>
+<rect x="40" y="130" width="60" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="70.0" y="159.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">key</text>
+<polygon points="62.0,180.0 70.0,170.0 78.0,180.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 100.0 155.0 L 130.0 155.0" fill="none" stroke="#c8102e" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 130.0 52.0 L 130.0 268.0" fill="none" stroke="#c8102e" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 130.0 95.0 L 170.0 95.0" fill="none" stroke="#c8102e" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 130.0 195.0 L 170.0 195.0" fill="none" stroke="#c8102e" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 130.0 52.0 L 350.0 52.0 L 350.0 60.0" fill="none" stroke="#c8102e" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 130.0 268.0 L 350.0 268.0 L 350.0 230.0" fill="none" stroke="#c8102e" stroke-width="2" stroke-linejoin="miter"/>
+<circle cx="130" cy="155" r="3" fill="#c8102e" stroke="#c8102e" stroke-width="1"/>
+<text x="220" y="305" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#c8102e">長い配線と大きなファンアウトが遅延の原因になる</text>
+<rect x="480" y="40" width="420" height="240" fill="white" stroke="black" stroke-width="2"/>
+<text x="690" y="28" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="black">(b) 中継のレジスタで区切り、近くに複製を置く</text>
+<rect x="640" y="60" width="80" height="70" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="680.0" y="99.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア</text>
+<rect x="640" y="160" width="80" height="70" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="680.0" y="199.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア</text>
+<rect x="810" y="60" width="80" height="70" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="850.0" y="99.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア</text>
+<rect x="810" y="160" width="80" height="70" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="850.0" y="199.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">コア</text>
+<rect x="495" y="130" width="55" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="522.5" y="159.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">key</text>
+<polygon points="514.5,180.0 522.5,170.0 530.5,180.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 550.0 155.0 L 562.0 155.0 L 562.0 95.0 L 570.0 95.0" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 562.0 155.0 L 562.0 195.0 L 570.0 195.0" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="570" y="80" width="22" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<polygon points="573.0,110.0 581.0,100.0 589.0,110.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 592.0 95.0 L 610.0 95.0" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="610" y="80" width="22" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<polygon points="613.0,110.0 621.0,100.0 629.0,110.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 632.0 95.0 L 640.0 95.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 600.0 95.0 L 600.0 50.0 L 727.0 50.0 L 727.0 95.0 L 735.0 95.0" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="735" y="80" width="22" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<polygon points="738.0,110.0 746.0,100.0 754.0,110.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 757.0 95.0 L 782.0 95.0" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="782" y="80" width="22" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<polygon points="785.0,110.0 793.0,100.0 801.0,110.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 804.0 95.0 L 810.0 95.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="570" y="180" width="22" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<polygon points="573.0,210.0 581.0,200.0 589.0,210.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 592.0 195.0 L 610.0 195.0" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="610" y="180" width="22" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<polygon points="613.0,210.0 621.0,200.0 629.0,210.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 632.0 195.0 L 640.0 195.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 600.0 195.0 L 600.0 270.0 L 727.0 270.0 L 727.0 195.0 L 735.0 195.0" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="735" y="180" width="22" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<polygon points="738.0,210.0 746.0,200.0 754.0,210.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 757.0 195.0 L 782.0 195.0" fill="none" stroke="#1f4fbf" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="782" y="180" width="22" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<polygon points="785.0,210.0 793.0,200.0 801.0,210.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 804.0 195.0 L 810.0 195.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="690" y="305" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#c8102e">どの区間も短い経路になる（中継 → 中継 → 複製 → コア）</text>
+<text x="690" y="325" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">鍵を変える前に処理中のブロックを出し切り、変えた後も届くまで流さない</text>
+</svg>

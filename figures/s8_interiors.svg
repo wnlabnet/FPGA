@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="365" viewBox="0 0 980 365">
+<defs><marker id="arrow-c8102e" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c8102e"/></marker><marker id="arrow-c8102e-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c8102e"/></marker><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="25" y="40" width="290" height="230" fill="white" stroke="black" stroke-width="3"/>
+<text x="170" y="28" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">tdes_core（同じ entity）</text>
+<text x="170" y="298" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="black">反復型 [B]</text>
+<text x="170" y="318" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#888888">小さい・スループットは低い</text>
+<path d="M 11.0 62.0 L 15.0 62.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="30" y="66" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">clk</text>
+<path d="M 11.0 86.0 L 15.0 86.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="30" y="90" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">rst</text>
+<path d="M 11.0 110.0 L 15.0 110.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="30" y="114" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">key</text>
+<path d="M 11.0 150.0 L 15.0 150.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="30" y="154" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">in_valid</text>
+<path d="M 25.0 174.0 L 21.0 174.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="30" y="178" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">in_ready</text>
+<path d="M 11.0 198.0 L 15.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="30" y="202" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">in_data</text>
+<path d="M 315.0 150.0 L 319.0 150.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="310" y="154" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="end" fill="#888888">out_valid</text>
+<path d="M 315.0 198.0 L 319.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="310" y="202" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="end" fill="#888888">out_data</text>
+<path d="M 80.0 198.0 L 95.0 198.0 L 95.0 208.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 95.0 208.0 L 95.0 208.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<polygon points="105.0,168.0 127.0,178.8 127.0,217.2 105.0,228.0" fill="white" stroke="black" stroke-width="2"/>
+<text x="114" y="193.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888"></text>
+<text x="114" y="213.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888"></text>
+<path d="M 127.0 198.0 L 125.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="135" y="180" width="40" height="36" fill="white" stroke="black" stroke-width="2" rx="8"/>
+<text x="155.0" y="201.85" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">1 R</text>
+<path d="M 175.0 198.0 L 187.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<circle cx="181" cy="198" r="3" fill="black" stroke="black" stroke-width="1"/>
+<rect x="187" y="180" width="30" height="36" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="202.0" y="201.85" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">lr</text>
+<path d="M 217.0 198.0 L 225.0 198.0 L 225.0 160.0 L 99.0 160.0 L 99.0 188.0 L 95.0 188.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 181.0 198.0 L 181.0 238.0 L 193.0 238.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="203" y="226" width="32" height="24" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="219.0" y="241.15" font-family="Noto Sans CJK JP, sans-serif" font-size="9" font-weight="normal" text-anchor="middle" fill="black">出力</text>
+<path d="M 235.0 238.0 L 249.0 238.0 L 249.0 198.0 L 263.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<rect x="135" y="100" width="72" height="26" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="171.0" y="116.85" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">FSM・cnt</text>
+<path d="M 150.0 126.0 L 150.0 142.0 L 116.0 142.0 L 116.0 161.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter" stroke-dasharray="4 3" marker-end="url(#arrow-c8102e)"/>
+<path d="M 135.0 108.0 L 87.0 108.0 L 87.0 174.0 L 79.0 174.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter" stroke-dasharray="4 3"/>
+<path d="M 207.0 113.0 L 257.0 113.0 L 257.0 150.0 L 263.0 150.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter" stroke-dasharray="4 3"/>
+<rect x="345" y="40" width="290" height="230" fill="white" stroke="black" stroke-width="3"/>
+<text x="490" y="28" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">tdes_core（同じ entity）</text>
+<text x="490" y="298" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="black">パイプライン型 [D]</text>
+<text x="490" y="318" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#888888">大きい・スループットが高い</text>
+<path d="M 331.0 62.0 L 335.0 62.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="350" y="66" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">clk</text>
+<path d="M 331.0 86.0 L 335.0 86.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="350" y="90" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">rst</text>
+<path d="M 331.0 110.0 L 335.0 110.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="350" y="114" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">key</text>
+<path d="M 331.0 150.0 L 335.0 150.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="350" y="154" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">in_valid</text>
+<path d="M 345.0 174.0 L 341.0 174.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="350" y="178" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">in_ready</text>
+<path d="M 331.0 198.0 L 335.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="350" y="202" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">in_data</text>
+<path d="M 635.0 150.0 L 639.0 150.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="630" y="154" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="end" fill="#888888">out_valid</text>
+<path d="M 635.0 198.0 L 639.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="630" y="202" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="end" fill="#888888">out_data</text>
+<path d="M 400.0 198.0 L 423.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 400.0 150.0 L 451.0 150.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter"/>
+<rect x="423" y="186" width="26" height="24" fill="white" stroke="black" stroke-width="2" rx="6"/>
+<text x="436.0" y="201.5" font-family="Noto Sans CJK JP, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="black">R</text>
+<rect x="451" y="186" width="12" height="24" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<rect x="451" y="141" width="12" height="18" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<path d="M 463.0 198.0 L 471.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 463.0 150.0 L 499.0 150.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter"/>
+<rect x="471" y="186" width="26" height="24" fill="white" stroke="black" stroke-width="2" rx="6"/>
+<text x="484.0" y="201.5" font-family="Noto Sans CJK JP, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="black">R</text>
+<rect x="499" y="186" width="12" height="24" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<rect x="499" y="141" width="12" height="18" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<path d="M 511.0 198.0 L 519.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 511.0 150.0 L 547.0 150.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter"/>
+<rect x="531" y="186" width="26" height="24" fill="white" stroke="black" stroke-width="2" rx="6"/>
+<text x="544.0" y="201.5" font-family="Noto Sans CJK JP, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="black">R</text>
+<rect x="559" y="186" width="12" height="24" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<rect x="559" y="141" width="12" height="18" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="521" y="203" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">…</text>
+<path d="M 571.0 198.0 L 583.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 571.0 150.0 L 583.0 150.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="505" y="136" font-family="Noto Sans CJK JP, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#888888">valid も段ごとに運ぶ</text>
+<text x="495" y="240" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">48 段（16 × 3）</text>
+<rect x="665" y="40" width="290" height="230" fill="white" stroke="black" stroke-width="3"/>
+<text x="810" y="28" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">tdes_core（同じ entity）</text>
+<text x="810" y="298" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="black">マルチコア [B×N]</text>
+<text x="810" y="318" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#888888">N ≤ 48 なら同じポートに収まる</text>
+<path d="M 651.0 62.0 L 655.0 62.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="670" y="66" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">clk</text>
+<path d="M 651.0 86.0 L 655.0 86.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="670" y="90" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">rst</text>
+<path d="M 651.0 110.0 L 655.0 110.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="670" y="114" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">key</text>
+<path d="M 651.0 150.0 L 655.0 150.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="670" y="154" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">in_valid</text>
+<path d="M 665.0 174.0 L 661.0 174.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="670" y="178" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">in_ready</text>
+<path d="M 651.0 198.0 L 655.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="670" y="202" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="start" fill="#888888">in_data</text>
+<path d="M 955.0 150.0 L 959.0 150.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="950" y="154" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="end" fill="#888888">out_valid</text>
+<path d="M 955.0 198.0 L 959.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="950" y="202" font-family="Noto Sans Mono CJK JP, monospace" font-size="10" font-weight="normal" text-anchor="end" fill="#888888">out_data</text>
+<rect x="740" y="140" width="24" height="122" fill="white" stroke="black" stroke-width="2"/>
+<text x="752" y="196" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">分</text>
+<text x="752" y="212" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">配</text>
+<rect x="857" y="140" width="24" height="122" fill="white" stroke="black" stroke-width="2"/>
+<text x="869" y="196" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">収</text>
+<text x="869" y="212" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">集</text>
+<path d="M 720.0 198.0 L 730.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="782" y="142" width="58" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="811.0" y="160.85" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">[B]</text>
+<path d="M 764.0 157.0 L 772.0 157.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 840.0 157.0 L 847.0 157.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="782" y="186" width="58" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="811.0" y="204.85" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">[B]</text>
+<path d="M 764.0 201.0 L 772.0 201.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 840.0 201.0 L 847.0 201.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="782" y="230" width="58" height="30" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="811.0" y="248.85" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="black">[B]</text>
+<path d="M 764.0 245.0 L 772.0 245.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 840.0 245.0 L 847.0 245.0" fill="none" stroke="black" stroke-width="1.2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 881.0 198.0 L 903.0 198.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<text x="490" y="350" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#c8102e">外から見た約束（ポートとハンドシェイク）は同じ。[D×N] のように 1 クロックに複数ブロックを処理する構成は、ポートを広げた別の entity が要る。</text>
+</svg>

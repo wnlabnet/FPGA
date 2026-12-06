@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="320" viewBox="0 0 940 320">
+<defs><marker id="arrow-1f4fbf" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f4fbf"/></marker><marker id="arrow-1f4fbf-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f4fbf"/></marker><marker id="arrow-888888" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#888888"/></marker><marker id="arrow-888888-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#888888"/></marker><marker id="arrow-c8102e" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c8102e"/></marker><marker id="arrow-c8102e-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c8102e"/></marker><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="80" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="black">ホスト</text>
+<text x="20" y="100" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="black">プログラム</text>
+<text x="20" y="200" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="black">FPGA</text>
+<path d="M 150.0 260.0 L 900.0 260.0" fill="none" stroke="#888888" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-888888)"/>
+<text x="910" y="282" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#888888">時間</text>
+<rect x="150" y="66" width="150" height="44" fill="#fde2c4" stroke="black" stroke-width="2"/>
+<text x="225.0" y="84.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">構成</text>
+<text x="225.0" y="101.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">（ビットストリーム）</text>
+<rect x="320" y="66" width="80" height="44" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="360.0" y="92.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">鍵を設定</text>
+<rect x="420" y="66" width="70" height="44" fill="#cfe0fb" stroke="black" stroke-width="2"/>
+<text x="455.0" y="84.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">平文を</text>
+<text x="455.0" y="101.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">送る</text>
+<rect x="496" y="66" width="70" height="44" fill="#cfe0fb" stroke="black" stroke-width="2"/>
+<text x="531.0" y="84.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">結果を</text>
+<text x="531.0" y="101.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">受け取る</text>
+<rect x="580" y="66" width="70" height="44" fill="#cfe0fb" stroke="black" stroke-width="2"/>
+<text x="615.0" y="84.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">平文を</text>
+<text x="615.0" y="101.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">送る</text>
+<rect x="656" y="66" width="70" height="44" fill="#cfe0fb" stroke="black" stroke-width="2"/>
+<text x="691.0" y="84.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">結果を</text>
+<text x="691.0" y="101.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">受け取る</text>
+<rect x="740" y="66" width="70" height="44" fill="#cfe0fb" stroke="black" stroke-width="2"/>
+<text x="775.0" y="84.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">平文を</text>
+<text x="775.0" y="101.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">送る</text>
+<rect x="816" y="66" width="70" height="44" fill="#cfe0fb" stroke="black" stroke-width="2"/>
+<text x="851.0" y="84.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">結果を</text>
+<text x="851.0" y="101.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">受け取る</text>
+<rect x="150" y="176" width="150" height="44" fill="white" stroke="black" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="225.0" y="202.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">未構成／構成中</text>
+<rect x="300" y="176" width="610" height="44" fill="#f7f7f7" stroke="black" stroke-width="2"/>
+<text x="605" y="203" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">Triple DES 回路が存在し続ける（データを待っている）</text>
+<rect x="460" y="168" width="70" height="16" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="495" y="162" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">演算</text>
+<path d="M 455.0 110.0 L 467.5 158.3" fill="none" stroke="#1f4fbf" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-1f4fbf)"/>
+<path d="M 520.0 168.0 L 529.1 119.8" fill="none" stroke="#1f4fbf" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-1f4fbf)"/>
+<rect x="620" y="168" width="70" height="16" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="655" y="162" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">演算</text>
+<path d="M 615.0 110.0 L 627.5 158.3" fill="none" stroke="#1f4fbf" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-1f4fbf)"/>
+<path d="M 680.0 168.0 L 689.1 119.8" fill="none" stroke="#1f4fbf" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-1f4fbf)"/>
+<rect x="780" y="168" width="70" height="16" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="815" y="162" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">演算</text>
+<path d="M 775.0 110.0 L 787.5 158.3" fill="none" stroke="#1f4fbf" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-1f4fbf)"/>
+<path d="M 840.0 168.0 L 849.1 119.8" fill="none" stroke="#1f4fbf" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-1f4fbf)"/>
+<path d="M 225.0 110.0 L 225.0 166.0" fill="none" stroke="#c8102e" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-c8102e)"/>
+<path d="M 360.0 110.0 L 360.0 166.0" fill="none" stroke="#888888" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-888888)"/>
+<text x="470" y="306" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">※ 送る・受け取るの順は概念を示したもの。実際には受け取りを先に始め、送信と重ねて進める（0.7）</text>
+<path d="M 160.0 36.0 L 290.0 36.0" fill="none" stroke="#c8102e" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-c8102e)" marker-start="url(#arrow-c8102e-s)"/>
+<path d="M 150.0 28.0 L 150.0 44.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 300.0 28.0 L 300.0 44.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="225.0" y="28" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">構成：回路を作る（1回）</text>
+<text x="225.0" y="28" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#c8102e">構成：回路を作る（1回）</text>
+<path d="M 430.0 36.0 L 876.0 36.0" fill="none" stroke="#c8102e" stroke-width="1.5" stroke-linejoin="miter" marker-end="url(#arrow-c8102e)" marker-start="url(#arrow-c8102e-s)"/>
+<path d="M 420.0 28.0 L 420.0 44.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 886.0 28.0 L 886.0 44.0" fill="none" stroke="#c8102e" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="653.0" y="28" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">データの送受信：作った回路を使う（何度でも）</text>
+<text x="653.0" y="28" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#c8102e">データの送受信：作った回路を使う（何度でも）</text>
+</svg>

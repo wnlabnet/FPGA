@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+<defs><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M 120.0 34.0 L 120.0 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="149.0" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">0</text>
+<path d="M 178.0 34.0 L 178.0 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="207.0" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">1</text>
+<path d="M 236.0 34.0 L 236.0 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="265.0" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">2</text>
+<path d="M 294.0 34.0 L 294.0 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="323.0" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">3</text>
+<path d="M 352.0 34.0 L 352.0 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="381.0" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">4</text>
+<path d="M 410.0 34.0 L 410.0 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="439.0" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">5</text>
+<path d="M 502.8 34.0 L 502.8 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="531.8" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">46</text>
+<path d="M 560.8 34.0 L 560.8 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="589.8" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">47</text>
+<path d="M 618.8 34.0 L 618.8 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="647.8" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">48</text>
+<path d="M 676.8 34.0 L 676.8 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="705.8" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">49</text>
+<path d="M 734.8 34.0 L 734.8 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="763.8" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">50</text>
+<path d="M 792.8 34.0 L 792.8 364.0" fill="none" stroke="#dddddd" stroke-width="1" stroke-linejoin="miter"/>
+<text x="821.8" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">51</text>
+<text x="108" y="63.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">clk</text>
+<path d="M 120.0 69.5 L 120.0 46.5 L 149.0 46.5 L 149.0 69.5 L 178.0 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 69.5 L 178.0 46.5 L 207.0 46.5 L 207.0 69.5 L 236.0 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 69.5 L 236.0 46.5 L 265.0 46.5 L 265.0 69.5 L 294.0 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 69.5 L 294.0 46.5 L 323.0 46.5 L 323.0 69.5 L 352.0 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 69.5 L 352.0 46.5 L 381.0 46.5 L 381.0 69.5 L 410.0 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 69.5 L 410.0 46.5 L 439.0 46.5 L 439.0 69.5 L 468.0 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 69.5 L 502.8 46.5 L 531.8 46.5 L 531.8 69.5 L 560.8 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 69.5 L 560.8 46.5 L 589.8 46.5 L 589.8 69.5 L 618.8 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 69.5 L 618.8 46.5 L 647.8 46.5 L 647.8 69.5 L 676.8 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 69.5 L 676.8 46.5 L 705.8 46.5 L 705.8 69.5 L 734.8 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 69.5 L 734.8 46.5 L 763.8 46.5 L 763.8 69.5 L 792.8 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 69.5 L 792.8 46.5 L 821.8 46.5 L 821.8 69.5 L 850.8 69.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="108" y="99.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">in_valid</text>
+<path d="M 120.0 105.5 L 178.0 105.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 82.5 L 178.0 105.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 82.5 L 236.0 82.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 82.5 L 236.0 105.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 105.5 L 294.0 105.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 82.5 L 294.0 105.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 82.5 L 352.0 82.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 82.5 L 410.0 82.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 82.5 L 468.0 82.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 82.5 L 560.8 82.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 82.5 L 618.8 82.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 82.5 L 676.8 82.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 82.5 L 734.8 82.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 82.5 L 734.8 105.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 105.5 L 792.8 105.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 105.5 L 850.8 105.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="108" y="135.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">in_ready</text>
+<path d="M 120.0 118.5 L 178.0 118.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 118.5 L 236.0 118.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 118.5 L 236.0 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 141.5 L 294.0 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 141.5 L 352.0 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 141.5 L 410.0 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 141.5 L 468.0 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 141.5 L 560.8 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 141.5 L 618.8 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 141.5 L 676.8 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 118.5 L 676.8 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 118.5 L 734.8 118.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 118.5 L 734.8 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 141.5 L 792.8 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 141.5 L 850.8 141.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="108" y="171.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">in_data</text>
+<polygon points="120.0,166.0 125.0,154.5 178.0,154.5 178.0,177.5 125.0,177.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 125.0 154.5 L 178.0 154.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 125.0 177.5 L 178.0 177.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 178.0 166.0 L 183.0 154.5 L 231.0 154.5 L 236.0 166.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 166.0 L 183.0 177.5 L 231.0 177.5 L 236.0 166.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<polygon points="236.0,166.0 241.0,154.5 294.0,154.5 294.0,177.5 241.0,177.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 241.0 154.5 L 294.0 154.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 241.0 177.5 L 294.0 177.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 294.0 166.0 L 299.0 154.5 L 352.0 154.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 166.0 L 299.0 177.5 L 352.0 177.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 154.5 L 410.0 154.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 177.5 L 410.0 177.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 154.5 L 468.0 154.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 177.5 L 468.0 177.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 166.0 L 507.8 154.5 L 560.8 154.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 166.0 L 507.8 177.5 L 560.8 177.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 154.5 L 618.8 154.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 177.5 L 618.8 177.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 154.5 L 676.8 154.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 177.5 L 676.8 177.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 154.5 L 729.8 154.5 L 734.8 166.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 177.5 L 729.8 177.5 L 734.8 166.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<polygon points="734.8,166.0 739.8,154.5 792.8,154.5 792.8,177.5 739.8,177.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 739.8 154.5 L 792.8 154.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 739.8 177.5 L 792.8 177.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="792.8,166.0 797.8,154.5 850.8,154.5 850.8,177.5 797.8,177.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 797.8 154.5 L 850.8 154.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 797.8 177.5 L 850.8 177.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="209.0" y="171.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P1</text>
+<text x="383.0" y="171.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P2</text>
+<text x="620.8" y="171.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P2</text>
+<text x="108" y="207.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">state</text>
+<path d="M 120.0 202.0 L 125.0 190.5 L 178.0 190.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 120.0 202.0 L 125.0 213.5 L 178.0 213.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 190.5 L 231.0 190.5 L 236.0 202.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 213.5 L 231.0 213.5 L 236.0 202.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 202.0 L 241.0 190.5 L 294.0 190.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 202.0 L 241.0 213.5 L 294.0 213.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 190.5 L 352.0 190.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 213.5 L 352.0 213.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 190.5 L 410.0 190.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 213.5 L 410.0 213.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 190.5 L 468.0 190.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 213.5 L 468.0 213.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 202.0 L 507.8 190.5 L 560.8 190.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 202.0 L 507.8 213.5 L 560.8 213.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 190.5 L 618.8 190.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 213.5 L 618.8 213.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 190.5 L 671.8 190.5 L 676.8 202.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 213.5 L 671.8 213.5 L 676.8 202.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 202.0 L 681.8 190.5 L 729.8 190.5 L 734.8 202.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 202.0 L 681.8 213.5 L 729.8 213.5 L 734.8 202.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 202.0 L 739.8 190.5 L 792.8 190.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 202.0 L 739.8 213.5 L 792.8 213.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 190.5 L 850.8 190.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 213.5 L 850.8 213.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="180.0" y="207.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">IDLE</text>
+<text x="354.0" y="207.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">RUN</text>
+<text x="591.8" y="207.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">RUN</text>
+<text x="707.8" y="207.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">IDLE</text>
+<text x="794.8" y="207.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">RUN</text>
+<text x="108" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">cnt</text>
+<path d="M 120.0 238.0 L 125.0 226.5 L 178.0 226.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 120.0 238.0 L 125.0 249.5 L 178.0 249.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 226.5 L 231.0 226.5 L 236.0 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 249.5 L 231.0 249.5 L 236.0 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 238.0 L 241.0 226.5 L 289.0 226.5 L 294.0 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 238.0 L 241.0 249.5 L 289.0 249.5 L 294.0 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 238.0 L 299.0 226.5 L 347.0 226.5 L 352.0 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 238.0 L 299.0 249.5 L 347.0 249.5 L 352.0 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 238.0 L 357.0 226.5 L 405.0 226.5 L 410.0 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 238.0 L 357.0 249.5 L 405.0 249.5 L 410.0 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 238.0 L 415.0 226.5 L 468.0 226.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 238.0 L 415.0 249.5 L 468.0 249.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 238.0 L 507.8 226.5 L 555.8 226.5 L 560.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 238.0 L 507.8 249.5 L 555.8 249.5 L 560.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 238.0 L 565.8 226.5 L 613.8 226.5 L 618.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 238.0 L 565.8 249.5 L 613.8 249.5 L 618.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 238.0 L 623.8 226.5 L 671.8 226.5 L 676.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 238.0 L 623.8 249.5 L 671.8 249.5 L 676.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 238.0 L 681.8 226.5 L 729.8 226.5 L 734.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 238.0 L 681.8 249.5 L 729.8 249.5 L 734.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 238.0 L 739.8 226.5 L 787.8 226.5 L 792.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 238.0 L 739.8 249.5 L 787.8 249.5 L 792.8 238.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 238.0 L 797.8 226.5 L 850.8 226.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 238.0 L 797.8 249.5 L 850.8 249.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="180.0" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">1</text>
+<text x="267.0" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">2</text>
+<text x="325.0" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">3</text>
+<text x="383.0" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">4</text>
+<text x="441.0" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">5</text>
+<text x="533.8" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">46</text>
+<text x="591.8" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">47</text>
+<text x="649.8" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">48</text>
+<text x="707.8" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">1</text>
+<text x="765.8" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">2</text>
+<text x="823.8" y="243.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">3</text>
+<text x="108" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">lr</text>
+<polygon points="120.0,274.0 125.0,262.5 178.0,262.5 178.0,285.5 125.0,285.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 125.0 262.5 L 178.0 262.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 125.0 285.5 L 178.0 285.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="178.0,274.0 183.0,262.5 236.0,262.5 236.0,285.5 183.0,285.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 183.0 262.5 L 236.0 262.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 183.0 285.5 L 236.0 285.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 236.0 274.0 L 241.0 262.5 L 289.0 262.5 L 294.0 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 274.0 L 241.0 285.5 L 289.0 285.5 L 294.0 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 274.0 L 299.0 262.5 L 347.0 262.5 L 352.0 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 274.0 L 299.0 285.5 L 347.0 285.5 L 352.0 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 274.0 L 357.0 262.5 L 405.0 262.5 L 410.0 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 274.0 L 357.0 285.5 L 405.0 285.5 L 410.0 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 274.0 L 415.0 262.5 L 468.0 262.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 274.0 L 415.0 285.5 L 468.0 285.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 274.0 L 507.8 262.5 L 555.8 262.5 L 560.8 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 274.0 L 507.8 285.5 L 555.8 285.5 L 560.8 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 274.0 L 565.8 262.5 L 613.8 262.5 L 618.8 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 274.0 L 565.8 285.5 L 613.8 285.5 L 618.8 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 274.0 L 623.8 262.5 L 671.8 262.5 L 676.8 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 274.0 L 623.8 285.5 L 671.8 285.5 L 676.8 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<polygon points="676.8,274.0 681.8,262.5 734.8,262.5 734.8,285.5 681.8,285.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 681.8 262.5 L 734.8 262.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 681.8 285.5 L 734.8 285.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 734.8 274.0 L 739.8 262.5 L 787.8 262.5 L 792.8 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 274.0 L 739.8 285.5 L 787.8 285.5 L 792.8 274.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 274.0 L 797.8 262.5 L 850.8 262.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 274.0 L 797.8 285.5 L 850.8 285.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="267.0" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P1:1</text>
+<text x="325.0" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P1:2</text>
+<text x="383.0" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P1:3</text>
+<text x="441.0" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P1:4</text>
+<text x="533.8" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P1:45</text>
+<text x="591.8" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P1:46</text>
+<text x="649.8" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P1:47</text>
+<text x="765.8" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P2:1</text>
+<text x="823.8" y="279.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">P2:2</text>
+<text x="108" y="315.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">out_valid</text>
+<path d="M 120.0 321.5 L 178.0 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 178.0 321.5 L 236.0 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 236.0 321.5 L 294.0 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 294.0 321.5 L 352.0 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 352.0 321.5 L 410.0 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 410.0 321.5 L 468.0 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 502.8 321.5 L 560.8 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 560.8 321.5 L 618.8 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 618.8 321.5 L 676.8 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 298.5 L 676.8 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 298.5 L 734.8 298.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 298.5 L 734.8 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 734.8 321.5 L 792.8 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 792.8 321.5 L 850.8 321.5" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="108" y="351.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="14" font-weight="normal" text-anchor="end" fill="black">out_data</text>
+<polygon points="120.0,346.0 125.0,334.5 178.0,334.5 178.0,357.5 125.0,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 125.0 334.5 L 178.0 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 125.0 357.5 L 178.0 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="178.0,346.0 183.0,334.5 236.0,334.5 236.0,357.5 183.0,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 183.0 334.5 L 236.0 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 183.0 357.5 L 236.0 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="236.0,346.0 241.0,334.5 294.0,334.5 294.0,357.5 241.0,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 241.0 334.5 L 294.0 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 241.0 357.5 L 294.0 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="294.0,346.0 299.0,334.5 352.0,334.5 352.0,357.5 299.0,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 299.0 334.5 L 352.0 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 299.0 357.5 L 352.0 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="352.0,346.0 357.0,334.5 410.0,334.5 410.0,357.5 357.0,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 357.0 334.5 L 410.0 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 357.0 357.5 L 410.0 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="410.0,346.0 415.0,334.5 468.0,334.5 468.0,357.5 415.0,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 415.0 334.5 L 468.0 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 415.0 357.5 L 468.0 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="502.8,346.0 507.8,334.5 560.8,334.5 560.8,357.5 507.8,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 507.8 334.5 L 560.8 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 507.8 357.5 L 560.8 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="560.8,346.0 565.8,334.5 618.8,334.5 618.8,357.5 565.8,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 565.8 334.5 L 618.8 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 565.8 357.5 L 618.8 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="618.8,346.0 623.8,334.5 676.8,334.5 676.8,357.5 623.8,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 623.8 334.5 L 676.8 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 623.8 357.5 L 676.8 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 676.8 346.0 L 681.8 334.5 L 729.8 334.5 L 734.8 346.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<path d="M 676.8 346.0 L 681.8 357.5 L 729.8 357.5 L 734.8 346.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<polygon points="734.8,346.0 739.8,334.5 792.8,334.5 792.8,357.5 739.8,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 739.8 334.5 L 792.8 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 739.8 357.5 L 792.8 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<polygon points="792.8,346.0 797.8,334.5 850.8,334.5 850.8,357.5 797.8,357.5" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<path d="M 797.8 334.5 L 850.8 334.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<path d="M 797.8 357.5 L 850.8 357.5" fill="none" stroke="#888888" stroke-width="1.2" stroke-linejoin="miter"/>
+<text x="707.8" y="351.0" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">C1</text>
+<text x="485.4" y="63.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#888888">…</text>
+<text x="485.4" y="99.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#888888">…</text>
+<text x="485.4" y="135.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#888888">…</text>
+<text x="485.4" y="171.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#888888">…</text>
+<text x="485.4" y="207.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#888888">…</text>
+<text x="485.4" y="243.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#888888">…</text>
+<text x="485.4" y="279.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#888888">…</text>
+<text x="485.4" y="315.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#888888">…</text>
+<text x="485.4" y="351.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#888888">…</text>
+<path d="M 236.0 36.0 L 236.0 368.0" fill="none" stroke="#c8102e" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="5 4"/>
+<text x="236" y="384" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">P1 受付</text>
+<text x="236" y="384" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#c8102e">P1 受付</text>
+<path d="M 734.8 36.0 L 734.8 368.0" fill="none" stroke="#c8102e" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="5 4"/>
+<text x="734.8" y="384" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">C1 受け取り・P2 受付（48 クロック後）</text>
+<text x="734.8" y="384" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#c8102e">C1 受け取り・P2 受付（48 クロック後）</text>
+<text x="10" y="20" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#888888">クロック番号</text>
+<text x="440" y="412" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">lr の「P1:k」は「P1 に k ラウンド適用した状態」を表す</text>
+<text x="440" y="432" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#888888">灰色の区間は、値が使われない（意味を持たない）ことを表す</text>
+</svg>

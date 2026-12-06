@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<defs><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="25" y="30" width="90" height="40" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="70" y="57" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="17" font-weight="normal" text-anchor="middle" font-style="italic" fill="black">L</text>
+<text x="80" y="62" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="11" font-weight="normal" text-anchor="start" fill="black">i−1</text>
+<rect x="205" y="30" width="90" height="40" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="250" y="57" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="17" font-weight="normal" text-anchor="middle" font-style="italic" fill="black">R</text>
+<text x="261" y="62" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="11" font-weight="normal" text-anchor="start" fill="black">i−1</text>
+<path d="M 63.0 95.0 L 77.0 85.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="79" y="94" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1f4fbf">32</text>
+<rect x="130" y="130" width="70" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="165.0" y="161.3" font-family="Noto Sans CJK JP, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" fill="black">f</text>
+<circle cx="250" cy="105" r="4" fill="black" stroke="black" stroke-width="1"/>
+<path d="M 250.0 70.0 L 250.0 290.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 250.0 105.0 L 165.0 105.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 165.0 105.0 L 165.0 120.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 320.0 155.0 L 210.0 155.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="326" y="160" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="16" font-weight="normal" text-anchor="start" font-style="italic" fill="black">K</text>
+<text x="338" y="165" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="11" font-weight="normal" text-anchor="start" fill="black">i</text>
+<text x="360" y="160" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#1f4fbf">（48）</text>
+<circle cx="70" cy="230" r="12" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 58.0 230.0 L 82.0 230.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 70.0 218.0 L 70.0 242.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 70.0 70.0 L 70.0 208.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 165.0 180.0 L 165.0 230.0 L 92.0 230.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 70.0 242.0 L 70.0 290.0 L 250.0 340.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 250.0 290.0 L 70.0 340.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 70.0 340.0 L 70.0 350.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 250.0 340.0 L 250.0 350.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="25" y="360" width="90" height="40" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="70" y="387" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="17" font-weight="normal" text-anchor="middle" font-style="italic" fill="black">L</text>
+<text x="80" y="392" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="11" font-weight="normal" text-anchor="start" fill="black">i</text>
+<rect x="205" y="360" width="90" height="40" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="250" y="387" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="17" font-weight="normal" text-anchor="middle" font-style="italic" fill="black">R</text>
+<text x="260" y="392" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="11" font-weight="normal" text-anchor="start" fill="black">i</text>
+<text x="264" y="322" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#888888">入れ替え</text>
+<rect x="430" y="20" width="440" height="385" fill="white" stroke="black" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="450" y="44" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="black">f の中身</text>
+<text x="570" y="44" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#888888">（R と鍵から 32 ビットを作る）</text>
+<path d="M 650.0 60.0 L 650.0 70.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="660" y="74" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1f4fbf">R（32）</text>
+<rect x="530" y="80" width="240" height="40" fill="white" stroke="black" stroke-width="2"/>
+<text x="650.0" y="104.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">E：拡大転置（32 → 48）</text>
+<path d="M 650.0 120.0 L 650.0 136.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<circle cx="650" cy="158" r="12" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 638.0 158.0 L 662.0 158.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 650.0 146.0 L 650.0 170.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 760.0 158.0 L 672.0 158.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="766" y="163" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="15" font-weight="normal" text-anchor="start" font-style="italic" fill="#1f4fbf">K</text>
+<text x="777" y="167" font-family="Latin Modern Roman, TeX Gyre Termes, serif" font-size="10" font-weight="normal" text-anchor="start" fill="#1f4fbf">i</text>
+<text x="784" y="163" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1f4fbf">（48）</text>
+<rect x="460" y="200" width="46" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="483.0" y="229.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">S1</text>
+<path d="M 483.0 182.0 L 483.0 200.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 483.0 250.0 L 483.0 272.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<rect x="508" y="200" width="46" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="531.0" y="229.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">S2</text>
+<path d="M 531.0 182.0 L 531.0 200.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 531.0 250.0 L 531.0 272.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<rect x="556" y="200" width="46" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="579.0" y="229.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">S3</text>
+<path d="M 579.0 182.0 L 579.0 200.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 579.0 250.0 L 579.0 272.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<rect x="604" y="200" width="46" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="627.0" y="229.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">S4</text>
+<path d="M 627.0 182.0 L 627.0 200.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 627.0 250.0 L 627.0 272.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<rect x="652" y="200" width="46" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="675.0" y="229.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">S5</text>
+<path d="M 675.0 182.0 L 675.0 200.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 675.0 250.0 L 675.0 272.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<rect x="700" y="200" width="46" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="723.0" y="229.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">S6</text>
+<path d="M 723.0 182.0 L 723.0 200.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 723.0 250.0 L 723.0 272.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<rect x="748" y="200" width="46" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="771.0" y="229.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">S7</text>
+<path d="M 771.0 182.0 L 771.0 200.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 771.0 250.0 L 771.0 272.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<rect x="796" y="200" width="46" height="50" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="819.0" y="229.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">S8</text>
+<path d="M 819.0 182.0 L 819.0 200.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 819.0 250.0 L 819.0 272.0" fill="none" stroke="black" stroke-width="1.4" stroke-linejoin="miter"/>
+<path d="M 650.0 170.0 L 650.0 182.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 483.0 182.0 L 813.0 182.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<text x="670" y="292" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#1f4fbf">各 S-box：6 入力・4 出力</text>
+<path d="M 483.0 272.0 L 813.0 272.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter"/>
+<path d="M 650.0 272.0 L 650.0 290.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="530" y="300" width="240" height="40" fill="white" stroke="black" stroke-width="2"/>
+<text x="650.0" y="324.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">P：転置（32 → 32）</text>
+<path d="M 650.0 340.0 L 650.0 362.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="660" y="366" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#1f4fbf">f(R, Kᵢ)（32）</text>
+<text x="650" y="395" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#c8102e">演算らしい演算は S-box と排他的論理和だけ。E と P は配線の並べ替え。</text>
+</svg>

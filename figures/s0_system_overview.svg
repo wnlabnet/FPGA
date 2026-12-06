@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410">
+<defs><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="20" y="30" width="330" height="360" fill="white" stroke="black" stroke-width="2"/>
+<text x="185" y="58" font-family="Noto Sans CJK JP, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="black">ホストマシン</text>
+<rect x="40" y="75" width="290" height="48" fill="white" stroke="black" stroke-width="2"/>
+<text x="185.0" y="104.25" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="black">アプリケーション（C言語など）</text>
+<rect x="40" y="140" width="290" height="44" fill="white" stroke="black" stroke-width="2"/>
+<text x="185.0" y="167.25" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="black">SDK・ライブラリ（API）</text>
+<rect x="40" y="201" width="290" height="44" fill="white" stroke="black" stroke-width="2"/>
+<text x="185.0" y="228.25" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="black">デバイスドライバ・OS</text>
+<rect x="40" y="300" width="130" height="64" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="105.0" y="337.25" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="black">CPU</text>
+<rect x="200" y="300" width="130" height="64" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="265.0" y="337.25" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="black">メインメモリ</text>
+<path d="M 185.0 133.0 L 185.0 130.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)" marker-start="url(#arrow-black-s)"/>
+<path d="M 185.0 194.0 L 185.0 191.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)" marker-start="url(#arrow-black-s)"/>
+<path d="M 185.0 255.0 L 185.0 290.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)" marker-start="url(#arrow-black-s)"/>
+<path d="M 180.0 332.0 L 190.0 332.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)" marker-start="url(#arrow-black-s)"/>
+<rect x="450" y="30" width="430" height="360" fill="white" stroke="black" stroke-width="2"/>
+<text x="665" y="58" font-family="Noto Sans CJK JP, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="black">FPGAカード（アクセラレータ）</text>
+<rect x="468" y="75" width="272" height="295" fill="white" stroke="black" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="604" y="97" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#888888">FPGA</text>
+<rect x="485" y="108" width="238" height="66" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="604.0" y="136.8" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">シェル</text>
+<text x="604.0" y="155.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">PCIe・DMA・制御レジスタ</text>
+<rect x="485" y="200" width="238" height="150" fill="white" stroke="black" stroke-width="2"/>
+<text x="580" y="222" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">ユーザー回路（開発対象）</text>
+<rect x="519" y="250" width="170" height="64" fill="white" stroke="black" stroke-width="3"/>
+<text x="604.0" y="287.25" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="black">tdes_core</text>
+<path d="M 672.0 184.0 L 672.0 240.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)" marker-start="url(#arrow-black-s)"/>
+<rect x="758" y="108" width="108" height="66" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="812.0" y="136.8" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">外部メモリ</text>
+<text x="812.0" y="155.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">（DDR）</text>
+<rect x="758" y="200" width="108" height="66" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="812.0" y="228.8" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">構成用</text>
+<text x="812.0" y="247.0" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">フラッシュ</text>
+<path d="M 733.0 141.0 L 748.0 141.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)" marker-start="url(#arrow-black-s)"/>
+<path d="M 340.0 332.0 L 400.0 332.0 L 400.0 141.0 L 475.0 141.0" fill="none" stroke="black" stroke-width="4" stroke-linejoin="miter" marker-end="url(#arrow-black)" marker-start="url(#arrow-black-s)"/>
+<text x="408" y="210" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="black">PCIe</text>
+<text x="408" y="228" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="black">など</text>
+<text x="408" y="252" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#c8102e">制御と</text>
+<text x="408" y="270" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#c8102e">データ</text>
+<text x="45" y="290" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#888888">ハードウェア</text>
+<path d="M 758.0 233.0 L 750.0 233.0" fill="none" stroke="black" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="812" y="290" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#888888">電源投入時に</text>
+<text x="812" y="306" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#888888">FPGA を構成</text>
+</svg>

@@ -1,0 +1,14 @@
+# 確認用の生成物（成果物ではない。scripts/build_pdf.py で作り直せる）
+build/
+pdf/
+
+# Python
+__pycache__/
+*.pyc
+
+# GHDL
+*.cf
+*.ghw
+
+# 資料作成の指示書（手元にだけ置く）
+docs/instruction.md

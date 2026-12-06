@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+<defs><marker id="arrow-c8102e" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c8102e"/></marker><marker id="arrow-c8102e-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#c8102e"/></marker><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="15" y="30" width="195" height="380" fill="white" stroke="black" stroke-width="2"/>
+<text x="112" y="55" font-family="Noto Sans CJK JP, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="black">ホスト</text>
+<rect x="30" y="75" width="165" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="112.5" y="101.1" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">アプリケーション</text>
+<text x="112.5" y="118.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">（API を呼ぶ）</text>
+<rect x="30" y="170" width="165" height="200" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="112" y="192" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">メインメモリ</text>
+<rect x="45" y="210" width="135" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="112.5" y="244.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">平文バッファ</text>
+<rect x="45" y="290" width="135" height="60" fill="white" stroke="black" stroke-width="2"/>
+<text x="112.5" y="324.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">暗号文バッファ</text>
+<rect x="250" y="30" width="735" height="380" fill="white" stroke="black" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="262" y="22" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#888888">FPGA</text>
+<rect x="258" y="40" width="337" height="362" fill="#f7f7f7" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="426" y="396" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">シェルのクロック域</text>
+<rect x="595" y="40" width="382" height="362" fill="#eef4fd" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="786" y="396" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">コアのクロック域</text>
+<rect x="268" y="55" width="160" height="320" fill="white" stroke="#888888" stroke-width="1"/>
+<text x="348" y="76" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="black">シェル</text>
+<rect x="283" y="105" width="130" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="348.0" y="126.4" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="black">制御レジスタ</text>
+<text x="348.0" y="142.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="black">（読み書き口）</text>
+<rect x="283" y="195" width="130" height="160" fill="white" stroke="black" stroke-width="2"/>
+<text x="348.0" y="270.79999999999995" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">DMA</text>
+<text x="348.0" y="288.99999999999994" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">エンジン</text>
+<rect x="445" y="55" width="290" height="320" fill="none" stroke="black" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="590" y="76" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="black">ラッパー回路</text>
+<rect x="460" y="105" width="125" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="522.5" y="126.4" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="black">鍵レジスタ</text>
+<text x="522.5" y="142.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="black">状態・カウンタ</text>
+<rect x="515" y="210" width="160" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="595.0" y="231.39999999999998" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="black">入力 FIFO</text>
+<text x="595.0" y="246.99999999999997" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="black">（非同期）</text>
+<rect x="515" y="290" width="160" height="50" fill="white" stroke="black" stroke-width="2"/>
+<text x="595.0" y="311.4" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="black">出力 FIFO</text>
+<text x="595.0" y="327.0" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="black">（非同期）</text>
+<text x="595" y="190" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">非同期 FIFO で境界をまたぐ（CDC）</text>
+<text x="595" y="190" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#c8102e">非同期 FIFO で境界をまたぐ（CDC）</text>
+<rect x="765" y="195" width="195" height="160" fill="white" stroke="black" stroke-width="3"/>
+<text x="862.5" y="270.5" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="black">tdes_core</text>
+<text x="862.5" y="290.0" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="black">（1 個または複数）</text>
+<path d="M 195.0 105.0 L 273.3 125.5" fill="none" stroke="#c8102e" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="5 3" marker-end="url(#arrow-c8102e)"/>
+<text x="232" y="96" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">制御</text>
+<text x="232" y="96" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#c8102e">制御</text>
+<path d="M 413.0 130.0 L 450.0 130.0" fill="none" stroke="#c8102e" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="5 3" marker-end="url(#arrow-c8102e)"/>
+<path d="M 585.0 130.0 L 862.0 130.0 L 862.0 185.0" fill="none" stroke="#c8102e" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="5 3" marker-end="url(#arrow-c8102e)"/>
+<text x="735" y="152" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#c8102e">key（処理の開始前に確定させる）</text>
+<path d="M 180.0 240.0 L 273.0 240.0" fill="none" stroke="black" stroke-width="3" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 283.0 320.0 L 190.0 320.0" fill="none" stroke="black" stroke-width="3" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 413.0 235.0 L 505.0 235.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 675.0 235.0 L 755.0 235.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 765.0 315.0 L 685.0 315.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 515.0 315.0 L 423.0 315.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="231" y="230" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">PCIe</text>
+<text x="231" y="290" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">各方向</text>
+<text x="231" y="290" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#1f4fbf">各方向</text>
+<text x="231" y="306" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">約 6 GB/s</text>
+<text x="231" y="306" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#1f4fbf">約 6 GB/s</text>
+<text x="862" y="376" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">[D] 1 個で 2 GB/s</text>
+</svg>

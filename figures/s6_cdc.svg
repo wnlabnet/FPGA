@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="330" viewBox="0 0 940 330">
+<defs><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="black">(a) 1 ビットの信号：2 段の同期化レジスタ</text>
+<rect x="20" y="50" width="130" height="170" fill="#f7f7f7" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="85" y="70" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">clk_a の域</text>
+<rect x="170" y="50" width="280" height="170" fill="#eef4fd" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="310" y="70" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">clk_b の域</text>
+<rect x="50" y="100" width="60" height="60" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="80.0" y="134.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">FF</text>
+<polygon points="72.0,160.0 80.0,150.0 88.0,160.0" fill="white" stroke="black" stroke-width="2"/>
+<rect x="200" y="100" width="60" height="60" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="230.0" y="134.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">FF1</text>
+<polygon points="222.0,160.0 230.0,150.0 238.0,160.0" fill="white" stroke="black" stroke-width="2"/>
+<rect x="320" y="100" width="60" height="60" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="350.0" y="134.55" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">FF2</text>
+<polygon points="342.0,160.0 350.0,150.0 358.0,160.0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M 110.0 130.0 L 190.0 130.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 260.0 130.0 L 310.0 130.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 380.0 130.0 L 430.0 130.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="230" y="190" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#c8102e">不安定になりうる</text>
+<text x="350" y="190" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#1f4fbf">1 周期待って安定</text>
+<text x="235" y="255" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">clk_b から見て、clk_a 側の変化はいつ起こるか分からない。</text>
+<text x="235" y="275" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">FF1 がセットアップ違反で不安定（メタステーブル）になっても、</text>
+<text x="235" y="295" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">次のエッジまでに落ち着く時間を与える。</text>
+<text x="490" y="30" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="black">(b) データの列：非同期 FIFO（デュアルクロック FIFO）</text>
+<path d="M 500.0 130.0 L 600.0 130.0" fill="none" stroke="black" stroke-width="3" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="500" y="118" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="black">書き込み</text>
+<text x="500" y="155" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="start" fill="#888888">clk_a</text>
+<rect x="610" y="80" width="200" height="100" fill="#f2f2f2" stroke="black" stroke-width="2"/>
+<text x="710.0" y="134.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">メモリ（RAM）</text>
+<path d="M 810.0 130.0 L 910.0 130.0" fill="none" stroke="black" stroke-width="3" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<text x="920" y="118" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="black">読み出し</text>
+<text x="920" y="155" font-family="Noto Sans Mono CJK JP, monospace" font-size="12" font-weight="normal" text-anchor="end" fill="#888888">clk_b</text>
+<text x="710" y="215" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">書き込み位置・読み出し位置を</text>
+<text x="710" y="233" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">グレイコードにして相手側へ同期化する</text>
+<text x="710" y="275" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#c8102e">ベンダーの IP を使うのが普通</text>
+</svg>

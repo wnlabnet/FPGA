@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345">
+<defs><marker id="arrow-1f4fbf" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f4fbf"/></marker><marker id="arrow-1f4fbf-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f4fbf"/></marker><marker id="arrow-888888" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#888888"/></marker><marker id="arrow-888888-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#888888"/></marker><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="34" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="black">開発時（回路を変えるたび）</text>
+<text x="20" y="164" font-family="Noto Sans CJK JP, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="black">実行時</text>
+<text x="710" y="166" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#1f4fbf">⑤〜⑦は重ねて進める（⑦の受け取りを先に始めておく）</text>
+<rect x="20" y="50" width="190" height="70" fill="white" stroke="black" stroke-width="2" rx="12"/>
+<text x="115.0" y="89.9" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">① HDL で回路を記述</text>
+<path d="M 210.0 85.0 L 240.0 85.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="250" y="50" width="190" height="70" fill="white" stroke="black" stroke-width="2" rx="12"/>
+<text x="345.0" y="80.80000000000001" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">② 論理合成・配置配線を経て</text>
+<text x="345.0" y="99.00000000000001" font-family="Noto Sans CJK JP, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="black">ビットストリームを生成</text>
+<rect x="20" y="180" width="165" height="70" fill="#fde2c4" stroke="black" stroke-width="2" rx="12"/>
+<text x="102.5" y="211.10000000000002" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">③ ビットストリームで</text>
+<text x="102.5" y="228.00000000000003" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">FPGA を構成</text>
+<path d="M 185.0 215.0 L 197.0 215.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="207" y="180" width="165" height="70" fill="#e3efcf" stroke="black" stroke-width="2" rx="12"/>
+<text x="289.5" y="211.10000000000002" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">④ 鍵を設定する</text>
+<text x="289.5" y="228.00000000000003" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">（セッションの最初）</text>
+<path d="M 372.0 215.0 L 384.0 215.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="394" y="180" width="165" height="70" fill="#cfe0fb" stroke="black" stroke-width="2" rx="12"/>
+<text x="476.5" y="211.10000000000002" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">⑤ ホストが平文を</text>
+<text x="476.5" y="228.00000000000003" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">FPGA へ渡す</text>
+<path d="M 559.0 215.0 L 571.0 215.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="581" y="180" width="165" height="70" fill="#cfe0fb" stroke="black" stroke-width="2" rx="12"/>
+<text x="663.5" y="211.10000000000002" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">⑥ FPGA 内部で</text>
+<text x="663.5" y="228.00000000000003" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">演算する</text>
+<path d="M 746.0 215.0 L 758.0 215.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<rect x="768" y="180" width="165" height="70" fill="#cfe0fb" stroke="black" stroke-width="2" rx="12"/>
+<text x="850.5" y="211.10000000000002" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">⑦ ホストが結果を</text>
+<text x="850.5" y="228.00000000000003" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">受け取る</text>
+<path d="M 345.0 120.0 L 345.0 150.0 L 102.5 150.0 L 102.5 170.0" fill="none" stroke="black" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-black)"/>
+<path d="M 823.0 250.0 L 823.0 266.0 L 476.5 266.0 L 476.5 260.0" fill="none" stroke="#1f4fbf" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-1f4fbf)"/>
+<text x="649.75" y="285" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#1f4fbf">データごとに繰り返す</text>
+<path d="M 878.0 250.0 L 878.0 302.0 L 289.5 302.0 L 289.5 260.0" fill="none" stroke="#888888" stroke-width="2" stroke-linejoin="miter" marker-end="url(#arrow-888888)"/>
+<text x="583.75" y="322" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#888888">鍵を変えるとき（新しいセッション）。構成はやり直さない</text>
+</svg>

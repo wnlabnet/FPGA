@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<defs><marker id="arrow-black" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker><marker id="arrow-black-s" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="black"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="90" y="30" width="600" height="380" fill="white" stroke="black" stroke-width="1.5"/>
+<path d="M 135.9 30.0 L 135.9 410.0" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="135.91628776352445" y="428" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">300</text>
+<path d="M 272.3 30.0 L 272.3 410.0" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="272.2583814169685" y="428" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">1,000</text>
+<path d="M 396.7 30.0 L 396.7 410.0" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="396.6690815691806" y="428" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">3,000</text>
+<path d="M 533.0 30.0 L 533.0 410.0" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="533.0111752226246" y="428" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">10,000</text>
+<path d="M 657.4 30.0 L 657.4 410.0" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="657.4218753748368" y="428" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#888888">30,000</text>
+<path d="M 90.0 387.7 L 690.0 387.7" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="82" y="391.6951071862804" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#888888">30</text>
+<path d="M 90.0 321.5 L 690.0 321.5" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="82" y="325.463799450771" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#888888">100</text>
+<path d="M 90.0 261.0 L 690.0 261.0" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="82" y="265.0284405196137" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#888888">300</text>
+<path d="M 90.0 194.8 L 690.0 194.8" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="82" y="198.7971327841043" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#888888">1,000</text>
+<path d="M 90.0 134.4 L 690.0 134.4" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="82" y="138.361773852947" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#888888">3,000</text>
+<path d="M 90.0 68.1 L 690.0 68.1" fill="none" stroke="#e5e5e5" stroke-width="1" stroke-linejoin="miter"/>
+<text x="82" y="72.1304661174376" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#888888">10,000</text>
+<text x="390.0" y="454" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="black">LUT 数（概算、対数目盛）</text>
+<text x="40" y="210.0" font-family="Noto Sans CJK JP, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#888888">MB/s</text>
+<text x="40" y="230.0" font-family="Noto Sans CJK JP, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#888888">（対数）</text>
+<path d="M 90.0 96.2 L 690.0 96.2" fill="none" stroke="#c8102e" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="6 4"/>
+<text x="698" y="100.2313077355094" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#c8102e">転送の上限 6 GB/s（仮定）</text>
+<path d="M 90.0 362.3 L 690.0 362.3" fill="none" stroke="#888888" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="6 4"/>
+<text x="698" y="366.30025210617515" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#888888">CPU 1 コア 48 MB/s（実測）</text>
+<rect x="454.6871956164001" y="337.9974270405038" width="12" height="12" fill="#c06000" stroke="#c06000" stroke-width="1"/>
+<text x="468.6871956164001" y="335.9974270405038" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[A]</text>
+<text x="468.6871956164001" y="335.9974270405038" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#c06000">[A]</text>
+<circle cx="171.29069024998824" cy="369.6238900675744" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="179.29069024998824" y="385.6238900675744" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[B]</text>
+<text x="179.29069024998824" y="385.6238900675744" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#1f4fbf">[B]</text>
+<circle cx="198.20545983827745" cy="353.7983167638564" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="206.20545983827745" y="369.7983167638564" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[B·2]</text>
+<text x="206.20545983827745" y="369.7983167638564" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#1f4fbf">[B·2]</text>
+<circle cx="238.16018699565947" cy="349.0117657178657" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="246.16018699565947" y="365.0117657178657" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[B·4]</text>
+<text x="246.16018699565947" y="365.0117657178657" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#1f4fbf">[B·4]</text>
+<circle cx="291.00181564639934" cy="346.45267014668275" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="299.00181564639934" y="338.45267014668275" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[B·8]</text>
+<text x="299.00181564639934" y="338.45267014668275" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#1f4fbf">[B·8]</text>
+<polygon points="460.7,149.7 467.7,156.7 460.7,163.7 453.7,156.7" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="452.6871956164001" y="146.66666666666669" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[D]</text>
+<text x="452.6871956164001" y="146.66666666666669" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#2e7d32">[D]</text>
+<polygon points="460.7,167.2 467.7,174.2 460.7,181.2 453.7,174.2" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="468.6871956164001" y="190.18500843439568" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[D·2]</text>
+<text x="468.6871956164001" y="190.18500843439568" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#2e7d32">[D·2]</text>
+<polygon points="460.7,202.8 467.7,209.8 460.7,216.8 453.7,209.8" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="468.6871956164001" y="225.75637898065028" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[D·4]</text>
+<text x="468.6871956164001" y="225.75637898065028" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#2e7d32">[D·4]</text>
+<circle cx="249.7851026386759" cy="331.4934239501368" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="241.7851026386759" y="323.4934239501368" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[B×2]</text>
+<text x="241.7851026386759" y="323.4934239501368" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#1f4fbf">[B×2]</text>
+<circle cx="295.7013904022004" cy="309.18853113641717" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="287.7013904022004" y="301.18853113641717" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[B×3]</text>
+<text x="287.7013904022004" y="301.18853113641717" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#1f4fbf">[B×3]</text>
+<circle cx="328.2795150273636" cy="293.3629578326992" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="336.2795150273636" y="307.3629578326992" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[B×4]</text>
+<text x="336.2795150273636" y="307.3629578326992" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#1f4fbf">[B×4]</text>
+<circle cx="452.69021517957566" cy="232.92759890154193" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="460.69021517957566" y="246.92759890154193" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[B×12]</text>
+<text x="460.69021517957566" y="246.92759890154193" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#1f4fbf">[B×12]</text>
+<circle cx="609.6790399569511" cy="156.66666666666669" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="617.6790399569511" y="172.66666666666669" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[B×48]</text>
+<text x="617.6790399569511" y="172.66666666666669" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#1f4fbf">[B×48]</text>
+<polygon points="539.2,111.5 546.2,118.5 539.2,125.5 532.2,118.5" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="531.1816080050878" y="108.53620054922902" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[D×2]</text>
+<text x="531.1816080050878" y="108.53620054922902" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#2e7d32">[D×2]</text>
+<polygon points="585.1,89.2 592.1,96.2 585.1,103.2 578.1,96.2" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="593.0978957686123" y="112.2313077355094" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[D×3]</text>
+<text x="593.0978957686123" y="112.2313077355094" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#2e7d32">[D×3]</text>
+<polygon points="617.7,73.4 624.7,80.4 617.7,87.4 610.7,80.4" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="625.6760203937755" y="72.40573443179142" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round">[D×4]</text>
+<text x="625.6760203937755" y="72.40573443179142" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#2e7d32">[D×4]</text>
+<circle cx="96" cy="476" r="6" fill="#1f4fbf" stroke="#1f4fbf" stroke-width="1"/>
+<text x="108" y="480" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="black">B：反復型（k は 1 クロックのラウンド数、×N はコア数）</text>
+<polygon points="510.0,469.0 517.0,476.0 510.0,483.0 503.0,476.0" fill="#2e7d32" stroke="#2e7d32" stroke-width="1"/>
+<text x="522" y="480" font-family="Noto Sans CJK JP, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="black">D：パイプライン　■ A：直結</text>
+</svg>
